@@ -21,4 +21,4 @@
 
 ## Important
 
-This is an early beta build. The APK must be attached to this GitHub Release before users can download it from the Releases page.
+This is an early beta build. 
