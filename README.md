@@ -14,20 +14,14 @@ TeleWave is a messaging application where users can register, sign in, find othe
 - View existing conversations on the main screen.
 - Exchange messages in private chats.
 
-## Push notifications
+## Planned features
 
-- Firebase Cloud Messaging (FCM) has been integrated on the server.
-- The server successfully initializes the Firebase project.
-- Delivery of new-message notifications to Android devices still needs to be tested. Until that test is complete, push notifications are not marked as a fully verified feature of this release.
-
-## Planned and in-progress features
-
-- Verify push-notification delivery on Android devices and complete new-message notifications.
 - Group chats.
 - Channels and channel management.
 - Photo, video and file sharing.
 - Voice messages.
 - Voice and video calls.
+- New-message notifications.
 - More profile and privacy settings.
 - Further interface and usability improvements.
 
@@ -48,3 +42,4 @@ This is an early beta release. Features and stability may change as development 
 - This repository is intended for distributing the Android APK only.
 - Application source code is not included in this repository.
 - Keep your account credentials private.
+
